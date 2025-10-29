@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية برينا - تعليم الإنجليزية عبر الإنترنت</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Cairo Font (for Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Load Icons (for social media) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* تطبيق خط "Cairo" على الموقع بالكامل */
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        /* ضبط موضع التمرير ليتناسب مع الهيدر الثابت */
+        html {
+            scroll-padding-top: 80px; /* اضبط هذه القيمة بناءً على ارتفاع الهيدر */
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header / Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto max-w-7xl px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-3xl font-bold text-blue-600">
+                أكاديمية برينا
+            </a>
+            
+            <!-- Navigation Links (for desktop) -->
+            <div class="hidden md:flex space-x-6 lg:space-x-8 items-center">
+                <a href="#why-us" class="text-gray-600 hover:text-blue-600 transition duration-300">لماذا تختارنا؟</a>
+                <a href="#courses" class="text-gray-600 hover:text-blue-600 transition duration-300">دوراتنا</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition duration-300">تواصل معنا</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScDOXhXQfHcqUnruFUiBjT-xyuZFHa0l4ZWZENBwSr_jpD5PA/viewform?usp=sharing" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-2.5 rounded-lg shadow-md transition duration-300">
+                    ابدأ الآن
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScDOXhXQfHcqUnruFUiBjT-xyuZFHa0l4ZWZENBwSr_jpD5PA/viewform?usp=sharing" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2 rounded-lg shadow-md transition duration-300">
+                    ابدأ
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-gray-50">
+            <div class="container mx-auto max-w-7xl px-6 py-20 md:py-32 flex flex-col lg:flex-row items-center">
+                <!-- Hero Text -->
+                <div class="lg:w-1/2 lg:pl-12 text-center lg:text-right mb-12 lg:mb-0">
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                        أتقِن الإنجليزية، وجهاً لوجه، عبر الإنترنت.
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8">
+                        دروس إنجليزية مخصصة للأطفال والكبار. حقق أهدافك مع مدرسين خبراء مكرسين لنجاحك.
+                    </p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScDOXhXQfHcqUnruFUiBjT-xyuZFHa0l4ZWZENBwSr_jpD5PA/viewform?usp=sharing" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-lg px-8 py-3.5 rounded-lg shadow-xl transition duration-300 transform hover:scale-105">
+                        ابدأ رحلتك اليوم
+                    </a>
+                </div>
+                
+                <!-- Hero Image -->
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1588196749107-c1518b4c23f1?q=80&w=600&h=400&fit=crop&crop=entropy" alt="شخص يدرس الإنجليزية أونلاين" class="rounded-xl shadow-2xl w-full h-full object-cover">
+                </div>
+            </div>
+            
+            <!-- Social Media Links -->
+            <div class="text-center pb-16">
+                <p class="text-gray-600 font-medium mb-4">تابعنا للحصول على التحديثات والنصائح!</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="https://www.instagram.com/brainaacademy/?hl=en" target="_blank" class="text-gray-500 hover:text-pink-600 transition duration-300">
+                        <i class="fab fa-instagram fa-2x"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@brainaacademyiq" target="_blank" class="text-gray-500 hover:text-black transition duration-300">
+                        <i class="fab fa-tiktok fa-2x"></i>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61580411132627" target="_blank" class="text-gray-500 hover:text-blue-700 transition duration-300">
+                        <i class="fab fa-facebook fa-2x"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section (Replaced iFrame with a Button) -->
+        <section id="start-now" class="py-20 md:py-32" style="background-color: #f0f9ff;"> <!-- Light blue background -->
+            <div class="container mx-auto max-w-4xl px-6 text-center">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 text-gray-900">
+                    هل أنت مستعد للبدء؟
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-3xl mx-auto">
+                    لمعرفة الأسعار والحصول على خطتك الدراسية المخصصة، اضغط على الزر أدناه واملأ النموذج السريع. سنتواصل معك على الفور.
+                </p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScDOXhXQfHcqUnruFUiBjT-xyuZFHa0l4ZWZENBwSr_jpD5PA/viewform?usp=sharing" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-lg px-10 py-4 rounded-lg shadow-xl transition duration-300 transform hover:scale-105 inline-block">
+                    احصل على خطتك الدراسية والأسعار
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contact" class="bg-gray-900 text-gray-300 py-16">
+            <div class="container mx-auto max-w-7xl px-6 text-center">
+                <a href="#" class="text-3xl font-bold text-white mb-6 block">
+                    أكاديمية برينا
+                </a>
+                
+                <div class="flex justify-center space-x-8 mb-8">
+                    <a href="#why-us" class="hover:text-white">لماذا تختارنا؟</a>
+                    <a href="#courses" class="hover:text-white">دوراتنا</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScDOXhXQfHcqUnruFUiBjT-xyuZFHa0l4ZWZENBwSr_jpD5PA/viewform?usp=sharing" target="_blank" class="hover:text-white">سجّل الآن</a>
+                </div>
+                
+                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8 mb-8" dir="ltr">
+                    <a href="mailto:ahmet.dmc7@gmail.com" class="hover:text-white flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 ml-2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                        </svg>
+                        ahmet.dmc7@gmail.com
+                    </a>
+                    <a href="tel:+905537087726" class="hover:text-white flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 ml-2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.103l-4.11-1.4A2.25 2.25 0 0 0 12.31 8.03l-2.528 2.528a18.734 18.734 0 0 1-8.23-8.23l2.528-2.528A2.25 2.25 0 0 0 6.103 2.98l-1.4-4.11a1.125 1.125 0 0 0-1.103-.852H2.25A2.25 2.25 0 0 0 0 4.5v2.25Z" />
+                        </svg>
+                        +90 553 708 7726
+                    </a>
+                </div>
+
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://www.instagram.com/brainaacademy/?hl=en" target="_blank" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-instagram fa-lg"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@brainaacademyiq" target="_blank" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-tiktok fa-lg"></i>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61580411132627" target="_blank" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-facebook fa-lg"></i>
+                    </a>
+                </div>
+                
+                <p class="text-sm text-gray-500">© 2025 Braina Academy. جميع الحقوق محفوظة.</p>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
+
+
+
+
+
